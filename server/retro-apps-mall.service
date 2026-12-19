@@ -1,0 +1,22 @@
+[Unit]
+Description=Retro Apps Mall on the isolated XP LAN
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /srv/retro-apps-mall/mall.py --bind 192.168.77.1 --allow 192.168.77.0/24 --port 8080
+Restart=on-failure
+RestartSec=5s
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+RestrictAddressFamilies=AF_UNIX AF_INET
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

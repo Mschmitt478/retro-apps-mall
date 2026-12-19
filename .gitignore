@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+client/mall.res
+client/*.exe
+server/site/downloads/*
+!server/site/downloads/.gitkeep
+tools/*.exe

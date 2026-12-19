@@ -1,0 +1,30 @@
+[
+  {
+    "name": "7-Zip",
+    "version": "4.65",
+    "year": "2009",
+    "category": "Utilities",
+    "description": "Open and create ZIP and 7z archives. Windows x86 installer.",
+    "filename": "7z465.exe",
+    "sha256": "8fe800a740fbe1beb1cfbd9ef73e413f5c18d1496741839399c1cefcaee3b211",
+    "source": "https://sourceforge.net/projects/sevenzip/files/7-Zip/4.65/7z465.exe/download",
+    "mirrors": [
+      "https://downloads.sourceforge.net/project/sevenzip/7-Zip/4.65/7z465.exe"
+    ]
+  },
+  {
+    "name": "DOSBox",
+    "version": "0.72",
+    "year": "2007",
+    "category": "Games & emulation",
+    "description": "Run DOS games and applications. Windows x86 installer.",
+    "filename": "DOSBox0.72-win32-installer.exe",
+    "sha256": "ffa4023d00faef42fc20c3938e99672869f46cd803a308ab489ece91ebdbf45f",
+    "source": "https://sourceforge.net/projects/dosbox/files/dosbox/0.72/DOSBox0.72-win32-installer.exe/download",
+    "mirrors": [
+      "https://downloads.sourceforge.net/project/dosbox/dosbox/0.72/DOSBox0.72-win32-installer.exe",
+      "https://netcologne.dl.sourceforge.net/project/dosbox/dosbox/0.72/DOSBox0.72-win32-installer.exe",
+      "https://phoenixnap.dl.sourceforge.net/project/dosbox/dosbox/0.72/DOSBox0.72-win32-installer.exe"
+    ]
+  }
+]
